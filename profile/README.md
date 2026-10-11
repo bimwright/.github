@@ -34,6 +34,8 @@ The naming explains the projects' origins; it does not claim ownership of the fi
 
 A shared architectural pattern runs through the whole `<ext>-mcp` family: predictable, auditable, reversible. If you're thinking of building one of these under a similar name, please reach out first — we'd rather collaborate than fragment.
 
+Maintained by [@lekhoa221](https://github.com/lekhoa221).
+
 ---
 
 <sub>Autodesk, AutoCAD, DWG, Inventor, Navisworks, and Revit are trademarks or registered trademarks of Autodesk, Inc., and/or its subsidiaries and/or affiliates. bimwright is an independent open-source project and is not affiliated with, sponsored by, or endorsed by Autodesk, Inc.</sub>
