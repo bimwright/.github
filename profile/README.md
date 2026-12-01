@@ -1,38 +1,44 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/bimwright/.github/master/assets/logos/bimwright-logo.png" alt="bimwright" width="480">
+  <img src="https://raw.githubusercontent.com/bimwright/.github/master/assets/logos/bimwright-logo.png" alt="bimwright" width="480" />
+</p>
+
+<h1 align="center">bimwright</h1>
+
+<p align="center">
+  Open-source local MCP gateways and BIM knowledge tooling for Autodesk desktop applications.
 </p>
 
 <p align="center">
-  English · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a>
+  English | <a href="README.vi.md">Tiếng Việt</a> | <a href="README.zh-CN.md">简体中文</a> | <a href="README.ja.md">日本語</a>
 </p>
 
-# bimwright
+## Overview
 
-Open-source tools connecting AI assistants to BIM and CAD applications.
+`bimwright` builds open-source `.NET` Model Context Protocol (MCP) gateways that connect MCP-capable AI clients (Claude, Antigravity, Codex, Grok Build, Pi, OpenCode, Devin, Kilo, Hermes, OpenClaw, and other stdio MCP clients) directly to local Autodesk Revit, AutoCAD, Inventor, and Navisworks Manage `2022-2027` sessions through their native APIs. Everything runs locally over authenticated loopback transport with no cloud relay.
 
-Work with Revit, AutoCAD, Navisworks, and Inventor through the Model Context Protocol (MCP). Our C# gateways run locally and connect MCP-capable AI clients to the applications’ native APIs. Inspect models and drawings, automate repetitive tasks, and create or modify native geometry and documentation with human direction and review.
+The name combines **BIM** with **wright**, an old English word for a maker or builder (as in *shipwright*). We build predictable, auditable, reversible tools for people who design and build.
 
-The name combines **BIM** with **wright**, an old word for a maker or builder—as in *shipwright*. We build tools for people who design and build.
+## Repositories
 
----
+| Repository | Host / Scope | Tools (Read-only) | Summary | License |
+|---|---|---:|---|---|
+| [**rvt-mcp**](https://github.com/bimwright/rvt-mcp) | Autodesk Revit 2022-2027 | 260 (105) | Query and audit BIM models, create and modify elements, views, sheets, schedules, families, MEP, and structural models. | Apache-2.0 |
+| [**dwg-mcp**](https://github.com/bimwright/dwg-mcp) | Autodesk AutoCAD 2022-2027 | 78 (29) | Query entities, layers, and blocks, draft and edit DWG geometry, dimensions, tables, Unicode text formatting, capture views, and export DXF. | Apache-2.0 |
+| [**ipt-mcp**](https://github.com/bimwright/ipt-mcp) | Autodesk Inventor 2022-2027 | 150 (39) | Build parametric parts, sketches, features, sheet metal, iParts, assemblies, and native engineering drawings with views, dimensions, and BOM tables. | Apache-2.0 |
+| [**nwd-mcp**](https://github.com/bimwright/nwd-mcp) | Autodesk Navisworks Manage 2022-2027 | 35 (25) | Query properties, search and select items, control visibility, and navigate saved viewpoints in federated coordination models. | Apache-2.0 |
+| [**bim-wiki**](https://github.com/bimwright/bim-wiki) | BIM Knowledge Base | - | Bilingual (Vietnamese-first) BIM reference covering ISO 19650, information management, project delivery, fillable templates, and Vietnam BIM regulations. | CC-BY-SA 4.0 |
 
-## Tools
+## Shared Architecture
 
-- [**rvt-mcp**](https://github.com/bimwright/rvt-mcp) — MCP gateway for Autodesk® Revit®. Inspect BIM models, create and modify elements, and work with views, sheets, and model data. Typed tools and transaction-safe batches support agent-driven BIM workflows and add-in development. Apache-2.0.
-- [**dwg-mcp**](https://github.com/bimwright/dwg-mcp) — MCP gateway for Autodesk® AutoCAD®. Inspect and edit DWG drawings, work with geometry, text, blocks, dimensions, and annotations, and capture and navigate drawing views. Supports repetitive CAD work and in-place translation workflows. Apache-2.0.
-- [**nwd-mcp**](https://github.com/bimwright/nwd-mcp) — MCP gateway for Autodesk® Navisworks® Manage. Query properties, search and select items, control visibility, and navigate saved viewpoints in federated models to support coordination and clash review. Apache-2.0.
-- [**ipt-mcp**](https://github.com/bimwright/ipt-mcp) — MCP gateway for Autodesk® Inventor®. Build parametric parts, sketches, and features; place and inspect assemblies; and create and refine native engineering drawings with views, dimensions, annotations, and tables. Apache-2.0.
-- [**bim-wiki**](https://github.com/bimwright/bim-wiki) — Vietnamese-first BIM knowledge base covering ISO 19650, information management, project delivery, and Vietnam’s BIM regulatory landscape. CC-BY-SA 4.0.
-
-The gateways provide typed tools for common tasks and C# execution for work beyond that surface. Optional ToolBaker workflows turn repeated patterns into reusable personal tools, with explicit acceptance rather than automatic self-learning. Each project README covers installation, supported application versions, capabilities, and safety limits.
+- **Local-only C#/.NET stack:** Every `<ext>-mcp` gateway pairs a local `.NET` MCP stdio server with a per-year in-process desktop add-in over token-authenticated loopback TCP or Named Pipe transport.
+- **Safety and verification first:** Every gateway enforces explicit PID and active-document pinning before writes, supports `--read-only` mode with test-verified allowlists, and surfaces live activity toasts and clickable reports inside the host app.
+- **Typed tools plus controlled extensibility:** Common workflows use typed MCP tools; advanced automation uses controlled synchronous C# scripting (with explicit off switches) and opt-in ToolBaker workflows that turn repeated patterns into reusable tools only after user approval.
 
 ## Naming
 
-The gateway names take inspiration from familiar file extensions: `.rvt` for Revit models, `.dwg` for AutoCAD drawings, `.nwd` for Navisworks coordination models, and `.ipt` for Inventor parts. The `<ext>-mcp` pattern helps users recognize the application and workflows each gateway serves and keeps the family naming consistent. These are recognition cues, not limits on the file types or workflows a gateway supports.
+The gateway names take inspiration from familiar file extensions: `.rvt` for Revit models, `.dwg` for AutoCAD drawings, `.ipt` for Inventor parts, and `.nwd` for Navisworks coordination models. The `<ext>-mcp` pattern helps users recognize the application and workflows each gateway serves and keeps the family naming consistent. These are recognition cues, not limits on the file types or workflows a gateway supports.
 
-The naming explains the projects' origins; it does not claim ownership of the file-format names or that those names are outside trademark protection. Related trademarks belong to their respective owners.
-
-A shared architectural pattern runs through the whole `<ext>-mcp` family: predictable, auditable, reversible. If you're thinking of building one of these under a similar name, please reach out first — we'd rather collaborate than fragment.
+The naming explains the projects' origins; it does not claim ownership of file-format names or suggest they are outside trademark protection. Related trademarks belong to their respective owners. If you are building a related tool under a similar name, please reach out first - we prefer collaboration over fragmentation.
 
 Maintained by [@lekhoa221](https://github.com/lekhoa221).
 
