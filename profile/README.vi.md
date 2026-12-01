@@ -1,39 +1,47 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/bimwright/.github/master/assets/logos/bimwright-logo.png" alt="bimwright" width="480">
+  <img src="https://raw.githubusercontent.com/bimwright/.github/master/assets/logos/bimwright-logo.png" alt="bimwright" width="480" />
+</p>
+
+<h1 align="center">bimwright</h1>
+
+<p align="center">
+  Cổng MCP mã nguồn mở chạy cục bộ và kho tri thức BIM cho các ứng dụng desktop của Autodesk.
 </p>
 
 <p align="center">
-  <a href="README.md">English</a> · Tiếng Việt · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a>
+  <a href="README.md">English</a> | Tiếng Việt | <a href="README.zh-CN.md">简体中文</a> | <a href="README.ja.md">日本語</a>
 </p>
 
-# bimwright
+## Tổng quan
 
-Các công cụ mã nguồn mở kết nối trợ lý AI với ứng dụng BIM và CAD.
+`bimwright` phát triển các cổng Model Context Protocol (MCP) mã nguồn mở bằng `.NET`, kết nối các AI client hỗ trợ MCP (Claude, Antigravity, Codex, Grok Build, Pi, OpenCode, Devin, Kilo, Hermes, OpenClaw và các stdio MCP client khác) trực tiếp tới phiên Autodesk Revit, AutoCAD, Inventor và Navisworks Manage `2022-2027` chạy trên máy bạn thông qua API gốc. Mọi thao tác chạy hoàn toàn cục bộ qua kênh loopback có xác thực, không qua cloud.
 
-Làm việc với Revit, AutoCAD, Navisworks và Inventor qua Model Context Protocol (MCP). Các gateway viết bằng C# chạy local, kết nối client AI hỗ trợ MCP với API gốc của ứng dụng. Khảo sát mô hình và bản vẽ, tự động hóa công việc lặp lại, tạo hoặc chỉnh sửa hình học và tài liệu kỹ thuật native dưới sự chỉ dẫn và kiểm tra của con người.
+Tên **bimwright** ghép **BIM** với **wright**, từ tiếng Anh cổ chỉ người thợ chế tạo hoặc xây dựng (như trong *shipwright*). Chúng tôi xây dựng công cụ dễ đoán, kiểm toán được và đảo ngược được cho người làm thiết kế và xây dựng.
 
-Tên **bimwright** ghép **BIM** với **wright**, một từ tiếng Anh cổ chỉ người thợ chế tạo hoặc xây dựng — như trong *shipwright* (thợ đóng tàu). Chúng tôi làm công cụ cho những người làm thiết kế và xây dựng.
+## Kho mã nguồn
 
----
+| Kho mã nguồn | Ứng dụng / Phạm vi | Công cụ (Chỉ đọc) | Tóm tắt | Giấy phép |
+|---|---|---:|---|---|
+| [**rvt-mcp**](https://github.com/bimwright/rvt-mcp) | Autodesk Revit 2022-2027 | 260 (105) | Truy vấn và kiểm toán mô hình BIM, tạo và sửa đối tượng, view, sheet, bảng thống kê, family, MEP và kết cấu. | Apache-2.0 |
+| [**dwg-mcp**](https://github.com/bimwright/dwg-mcp) | Autodesk AutoCAD 2022-2027 | 78 (29) | Truy vấn entity, layer, block, vẽ và sửa hình học DWG, kích thước, bảng, chuẩn hóa text Unicode, chụp view và xuất DXF. | Apache-2.0 |
+| [**ipt-mcp**](https://github.com/bimwright/ipt-mcp) | Autodesk Inventor 2022-2027 | 150 (39) | Dựng chi tiết tham số, sketch, feature, kim loại tấm, iPart, cụm lắp ráp và bản vẽ kỹ thuật native kèm view, kích thước và bảng BOM. | Apache-2.0 |
+| [**nwd-mcp**](https://github.com/bimwright/nwd-mcp) | Autodesk Navisworks Manage 2022-2027 | 35 (25) | Truy vấn thuộc tính, tìm và chọn đối tượng, điều khiển hiển thị và điều hướng viewpoint trong mô hình phối hợp tổng hợp. | Apache-2.0 |
+| [**bim-wiki**](https://github.com/bimwright/bim-wiki) | Kho tri thức BIM | - | Kho tri thức BIM song ngữ (ưu tiên tiếng Việt) về ISO 19650, quản lý thông tin, triển khai dự án, biểu mẫu điền sẵn và pháp lý BIM Việt Nam. | CC-BY-SA 4.0 |
 
-## Công cụ
+## Kiến trúc chung
 
-- [**rvt-mcp**](https://github.com/bimwright/rvt-mcp) — MCP gateway cho Autodesk® Revit®. Khảo sát mô hình BIM, tạo và chỉnh sửa element, làm việc với view, sheet và dữ liệu mô hình. Các tool có kiểu dữ liệu rõ ràng và batch an toàn về transaction hỗ trợ quy trình BIM qua agent và phát triển add-in. Apache-2.0.
-- [**dwg-mcp**](https://github.com/bimwright/dwg-mcp) — MCP gateway cho Autodesk® AutoCAD®. Khảo sát và chỉnh sửa bản vẽ DWG; làm việc với hình học, text, block, kích thước và chú thích; chụp và điều hướng view bản vẽ. Hỗ trợ công việc CAD lặp lại và quy trình dịch text tại chỗ. Apache-2.0.
-- [**nwd-mcp**](https://github.com/bimwright/nwd-mcp) — MCP gateway cho Autodesk® Navisworks® Manage. Truy vấn thuộc tính, tìm và chọn đối tượng, điều khiển hiển thị và điều hướng viewpoint đã lưu trong mô hình tổng hợp để hỗ trợ phối hợp và rà soát xung đột. Apache-2.0.
-- [**ipt-mcp**](https://github.com/bimwright/ipt-mcp) — MCP gateway cho Autodesk® Inventor®. Dựng part, sketch và feature tham số; bố trí và khảo sát assembly; tạo và hoàn thiện bản vẽ kỹ thuật native với view, kích thước, chú thích và bảng. Apache-2.0.
-- [**bim-wiki**](https://github.com/bimwright/bim-wiki) — Kho kiến thức BIM ưu tiên tiếng Việt, bao gồm ISO 19650, quản lý thông tin, triển khai dự án và khung pháp lý BIM tại Việt Nam. CC-BY-SA 4.0.
-
-Các gateway cung cấp tool có kiểu dữ liệu rõ ràng cho tác vụ phổ biến và khả năng chạy C# cho công việc ngoài phạm vi đó. Quy trình ToolBaker tùy chọn biến pattern lặp lại thành tool cá nhân tái sử dụng, cần chấp thuận rõ ràng thay vì tự động tự học. README của từng dự án trình bày cách cài đặt, phiên bản ứng dụng hỗ trợ, khả năng và giới hạn an toàn.
+- **Thuần C#/.NET chạy cục bộ:** Mỗi cổng `<ext>-mcp` gồm một MCP stdio server `.NET` cục bộ kết nối tới add-in in-process theo từng năm phiên bản qua Loopback TCP hoặc Named Pipe có xác thực token.
+- **Ưu tiên an toàn và đối chiếu:** Mỗi cổng bắt buộc ghim PID và tài liệu đang mở trước khi ghi, hỗ trợ chế độ `--read-only` với danh sách allowlist có test kiểm chứng, kèm thông báo tiến độ và cửa sổ báo cáo có link nhảy tới đối tượng ngay trong ứng dụng.
+- **Công cụ có kiểu kèm mở rộng có kiểm soát:** Tác vụ thường dùng đi qua công cụ MCP có kiểu rõ ràng; tác vụ nâng cao dùng C# đồng bộ có kiểm soát (có nút tắt tường minh) và ToolBaker tùy chọn chỉ đóng gói khi người dùng chấp thuận.
 
 ## Cách đặt tên
 
-Tên các gateway lấy cảm hứng từ phần mở rộng tệp quen thuộc: `.rvt` cho mô hình Revit, `.dwg` cho bản vẽ AutoCAD, `.nwd` cho mô hình phối hợp Navisworks và `.ipt` cho chi tiết Inventor. Quy ước `<ext>-mcp` giúp người dùng nhận ra ứng dụng và quy trình mà mỗi gateway phục vụ, đồng thời giữ cách gọi nhất quán trong cả nhóm dự án. Đây là dấu hiệu nhận diện, không phải giới hạn về loại tệp hoặc quy trình mà gateway hỗ trợ.
+Tên các cổng lấy cảm hứng từ phần mở rộng tệp quen thuộc: `.rvt` cho mô hình Revit, `.dwg` cho bản vẽ AutoCAD, `.ipt` cho chi tiết Inventor và `.nwd` cho mô hình phối hợp Navisworks. Quy ước `<ext>-mcp` giúp người dùng nhận diện nhanh ứng dụng và quy trình phục vụ, đồng thời giữ tên gọi thống nhất cho cả hệ sinh thái. Đây là dấu hiệu nhận diện, không phải giới hạn về định dạng tệp hay quy trình hỗ trợ.
 
-Cách đặt tên giải thích nguồn gốc dự án, không hàm ý chúng tôi sở hữu tên định dạng tệp hoặc các tên đó nằm ngoài phạm vi bảo hộ nhãn hiệu. Các nhãn hiệu liên quan thuộc chủ sở hữu tương ứng.
+Cách đặt tên giải thích nguồn gốc dự án, không hàm ý sở hữu tên định dạng tệp hay đứng ngoài phạm vi bảo hộ nhãn hiệu. Các nhãn hiệu liên quan thuộc chủ sở hữu tương ứng. Nếu bạn dự định xây dựng công cụ tương tự dưới tên gọi gần giống, vui lòng liên hệ trước - chúng tôi ưu tiên hợp tác hơn là phân mảnh.
 
-Cả họ `<ext>-mcp` dùng chung một pattern kiến trúc: predictable, auditable, reversible. Nếu bạn đang nghĩ đến việc tự build một cái tương tự dưới tên gần giống, vui lòng liên hệ trước — chúng tôi muốn hợp tác hơn là làm fragment thị trường.
+Duy trì bởi [@lekhoa221](https://github.com/lekhoa221).
 
 ---
 
-<sub>Autodesk, AutoCAD, DWG, Inventor, Navisworks và Revit là nhãn hiệu hoặc nhãn hiệu đã đăng ký của Autodesk, Inc. và/hoặc các công ty con, công ty liên kết. bimwright là một dự án open-source độc lập, không liên kết, không được tài trợ, và không được bảo chứng bởi Autodesk, Inc.</sub>
+<sub>Autodesk, AutoCAD, DWG, Inventor, Navisworks và Revit là nhãn hiệu hoặc nhãn hiệu đã đăng ký của Autodesk, Inc. và/hoặc các công ty con, công ty liên kết. bimwright là dự án mã nguồn mở độc lập, không liên kết, không được tài trợ và không được bảo chứng bởi Autodesk, Inc.</sub>
