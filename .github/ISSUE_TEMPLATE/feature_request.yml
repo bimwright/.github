@@ -1,0 +1,27 @@
+name: Feature request
+description: Suggest a new MCP tool, workflow improvement, or knowledge-base topic
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or workflow
+      description: What task are you trying to accomplish, and what is missing today?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed tool or behavior
+      description: Describe the ideal tool name, inputs/outputs, or user experience.
+    validations:
+      required: false
+
+  - type: input
+    id: context
+    attributes:
+      label: Target host app & version
+      placeholder: e.g. Revit 2026, AutoCAD 2025, Inventor 2026, Navisworks 2025, or bim-wiki
+    validations:
+      required: false

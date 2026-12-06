@@ -1,0 +1,62 @@
+name: Bug report
+description: Report a bug, installation problem, or unexpected MCP tool behavior
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: host-version
+    attributes:
+      label: Autodesk host version
+      description: Which desktop host year are you running?
+      options:
+        - "2022"
+        - "2023"
+        - "2024"
+        - "2025"
+        - "2026"
+        - "2027"
+        - "Not applicable (docs / bim-wiki)"
+    validations:
+      required: false
+
+  - type: input
+    id: gateway-version
+    attributes:
+      label: Gateway version
+      description: Release tag or build version (e.g. v2.5.3).
+      placeholder: v2.5.3
+    validations:
+      required: false
+
+  - type: input
+    id: mcp-client
+    attributes:
+      label: MCP client & OS
+      description: Which client are you connecting from?
+      placeholder: Claude Code / Claude Desktop / Codex Desktop / Antigravity / Cursor on Windows 11
+    validations:
+      required: false
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the actual behavior and what you expected instead.
+    validations:
+      required: true
+
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: Tool name, arguments, or sequence of actions to reproduce the issue.
+    validations:
+      required: false
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error output or logs
+      description: Paste relevant stderr, toast/report messages, or error codes (please redact private project paths or secrets).
+      render: text
+    validations:
+      required: false
