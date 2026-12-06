@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Questions, Setup Help & Show and Tell
+    url: https://github.com/bimwright/.github/discussions
+    about: Ask usage or setup questions, share workflows, or discuss ideas in GitHub Discussions.
