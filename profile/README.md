@@ -26,7 +26,7 @@ The name combines **BIM** with **wright**, an old English word for a maker or bu
 
 | Repository | Host / Scope | Tools (Read-only) | Summary | License |
 |---|---|---:|---|---|
-| [**rvt-mcp**](https://github.com/bimwright/rvt-mcp) | Autodesk Revit 2022-2027 | 260 (105) | Query and audit BIM models, create and modify elements, views, sheets, schedules, families, MEP, and structural models. | Apache-2.0 |
+| [**rvt-mcp**](https://github.com/bimwright/rvt-mcp) | Autodesk Revit 2022-2027 | 263 (106) | Query and audit BIM models, create and modify elements, views, sheets, schedules, families, MEP, and structural models. | Apache-2.0 |
 | [**dwg-mcp**](https://github.com/bimwright/dwg-mcp) | Autodesk AutoCAD 2022-2027 | 78 (29) | Query entities, layers, and blocks, draft and edit DWG geometry, dimensions, tables, Unicode text formatting, capture views, and export DXF. | Apache-2.0 |
 | [**ipt-mcp**](https://github.com/bimwright/ipt-mcp) | Autodesk Inventor 2022-2027 | 150 (39) | Build parametric parts, sketches, features, sheet metal, iParts, assemblies, and native engineering drawings with views, dimensions, and BOM tables. | Apache-2.0 |
 | [**nwd-mcp**](https://github.com/bimwright/nwd-mcp) | Autodesk Navisworks Manage 2022-2027 | 35 (25) | Query properties, search and select items, control visibility, and navigate saved viewpoints in federated coordination models. | Apache-2.0 |

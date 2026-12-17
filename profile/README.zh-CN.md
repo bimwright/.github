@@ -26,7 +26,7 @@
 
 | 仓库 | 宿主应用 / 范围 | 工具数 (只读) | 简介 | 许可证 |
 |---|---|---:|---|---|
-| [**rvt-mcp**](https://github.com/bimwright/rvt-mcp) | Autodesk Revit 2022-2027 | 260 (105) | 查询与审计 BIM 模型，创建和修改构件、视图、图纸、明细表、族、MEP 与结构模型。 | Apache-2.0 |
+| [**rvt-mcp**](https://github.com/bimwright/rvt-mcp) | Autodesk Revit 2022-2027 | 263 (106) | 查询与审计 BIM 模型，创建和修改构件、视图、图纸、明细表、族、MEP 与结构模型。 | Apache-2.0 |
 | [**dwg-mcp**](https://github.com/bimwright/dwg-mcp) | Autodesk AutoCAD 2022-2027 | 78 (29) | 查询实体、图层与块，绘制和编辑 DWG 几何、标注、表格与 Unicode 排版，截取视图并导出 DXF。 | Apache-2.0 |
 | [**ipt-mcp**](https://github.com/bimwright/ipt-mcp) | Autodesk Inventor 2022-2027 | 150 (39) | 创建参数化零件、草图、特征、钣金、iPart、装配体，以及包含视图、标注与明细栏的原生工程图。 | Apache-2.0 |
 | [**nwd-mcp**](https://github.com/bimwright/nwd-mcp) | Autodesk Navisworks Manage 2022-2027 | 35 (25) | 在联邦协调模型中查询属性、搜索选择对象、控制可见性并导航已保存视点。 | Apache-2.0 |

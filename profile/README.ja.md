@@ -26,7 +26,7 @@
 
 | リポジトリ | 対象アプリ / 範囲 | ツール数 (読取専用) | 概要 | ライセンス |
 |---|---|---:|---|---|
-| [**rvt-mcp**](https://github.com/bimwright/rvt-mcp) | Autodesk Revit 2022-2027 | 260 (105) | BIM モデルの照会・監査、要素の作成・編集、ビュー・シート・集計表・ファミリ・MEP・構造モデル操作。 | Apache-2.0 |
+| [**rvt-mcp**](https://github.com/bimwright/rvt-mcp) | Autodesk Revit 2022-2027 | 263 (106) | BIM モデルの照会・監査、要素の作成・編集、ビュー・シート・集計表・ファミリ・MEP・構造モデル操作。 | Apache-2.0 |
 | [**dwg-mcp**](https://github.com/bimwright/dwg-mcp) | Autodesk AutoCAD 2022-2027 | 78 (29) | エンティティ・画層・ブロックの照会、DWG 作図・編集、寸法・表・Unicode テキスト整形、ビュー取得、DXF 出力。 | Apache-2.0 |
 | [**ipt-mcp**](https://github.com/bimwright/ipt-mcp) | Autodesk Inventor 2022-2027 | 150 (39) | パラメトリックパーツ、スケッチ、フィーチャ、板金、iPart、アセンブリ、ビュー・寸法・部品表付きネイティブ図面作成。 | Apache-2.0 |
 | [**nwd-mcp**](https://github.com/bimwright/nwd-mcp) | Autodesk Navisworks Manage 2022-2027 | 35 (25) | 統合調整モデルのプロパティ照会、検索・選択、表示切替、保存済みビューポイント移動。 | Apache-2.0 |

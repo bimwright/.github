@@ -26,7 +26,7 @@ Tên **bimwright** ghép **BIM** với **wright**, từ tiếng Anh cổ chỉ n
 
 | Kho mã nguồn | Ứng dụng / Phạm vi | Công cụ (Chỉ đọc) | Tóm tắt | Giấy phép |
 |---|---|---:|---|---|
-| [**rvt-mcp**](https://github.com/bimwright/rvt-mcp) | Autodesk Revit 2022-2027 | 260 (105) | Truy vấn và kiểm toán mô hình BIM, tạo và sửa đối tượng, view, sheet, bảng thống kê, family, MEP và kết cấu. | Apache-2.0 |
+| [**rvt-mcp**](https://github.com/bimwright/rvt-mcp) | Autodesk Revit 2022-2027 | 263 (106) | Truy vấn và kiểm toán mô hình BIM, tạo và sửa đối tượng, view, sheet, bảng thống kê, family, MEP và kết cấu. | Apache-2.0 |
 | [**dwg-mcp**](https://github.com/bimwright/dwg-mcp) | Autodesk AutoCAD 2022-2027 | 78 (29) | Truy vấn entity, layer, block, vẽ và sửa hình học DWG, kích thước, bảng, chuẩn hóa text Unicode, chụp view và xuất DXF. | Apache-2.0 |
 | [**ipt-mcp**](https://github.com/bimwright/ipt-mcp) | Autodesk Inventor 2022-2027 | 150 (39) | Dựng chi tiết tham số, sketch, feature, kim loại tấm, iPart, cụm lắp ráp và bản vẽ kỹ thuật native kèm view, kích thước và bảng BOM. | Apache-2.0 |
 | [**nwd-mcp**](https://github.com/bimwright/nwd-mcp) | Autodesk Navisworks Manage 2022-2027 | 35 (25) | Truy vấn thuộc tính, tìm và chọn đối tượng, điều khiển hiển thị và điều hướng viewpoint trong mô hình phối hợp tổng hợp. | Apache-2.0 |
