@@ -28,8 +28,8 @@
 |---|---|---:|---|---|
 | [**rvt-mcp**](https://github.com/bimwright/rvt-mcp) | Autodesk Revit 2022-2027 | 266 (107) | BIM モデルの照会・監査、要素の作成・編集、ビュー・シート・集計表・ファミリ・MEP・構造モデル操作。 | Apache-2.0 |
 | [**dwg-mcp**](https://github.com/bimwright/dwg-mcp) | Autodesk AutoCAD 2022-2027 | 84 (31) | エンティティ・画層・ブロックの照会、DWG 作図・編集、寸法・表・Unicode テキスト整形、ビュー取得、DXF 出力。 | Apache-2.0 |
-| [**ipt-mcp**](https://github.com/bimwright/ipt-mcp) | Autodesk Inventor 2022-2027 | 150 (39) | パラメトリックパーツ、スケッチ、フィーチャ、板金、iPart、アセンブリ、ビュー・寸法・部品表付きネイティブ図面作成。 | Apache-2.0 |
-| [**nwd-mcp**](https://github.com/bimwright/nwd-mcp) | Autodesk Navisworks Manage 2022-2027 | 35 (25) | 統合調整モデルのプロパティ照会、検索・選択、表示切替、保存済みビューポイント移動。 | Apache-2.0 |
+| [**ipt-mcp**](https://github.com/bimwright/ipt-mcp) | Autodesk Inventor 2022-2027 | 155 (41) | パラメトリックパーツ、スケッチ、フィーチャ、板金、iPart、アセンブリ、ビュー・寸法・部品表付きネイティブ図面作成。 | Apache-2.0 |
+| [**nwd-mcp**](https://github.com/bimwright/nwd-mcp) | Autodesk Navisworks Manage 2022-2027 | 45 (28) | 統合調整モデルのプロパティ照会、検索・選択、表示切替、保存済みビューポイント移動。 | Apache-2.0 |
 | [**bim-wiki**](https://github.com/bimwright/bim-wiki) | BIM ナレッジベース | - | ベトナム語中心のバイリンガル BIM ナレッジベース。ISO 19650、情報管理、入力可能テンプレート、ベトナム BIM 法規を収録。 | CC-BY-SA 4.0 |
 
 ## 共通アーキテクチャ
