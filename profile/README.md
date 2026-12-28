@@ -28,8 +28,8 @@ The name combines **BIM** with **wright**, an old English word for a maker or bu
 |---|---|---:|---|---|
 | [**rvt-mcp**](https://github.com/bimwright/rvt-mcp) | Autodesk Revit 2022-2027 | 266 (107) | Query and audit BIM models, create and modify elements, views, sheets, schedules, families, MEP, and structural models. | Apache-2.0 |
 | [**dwg-mcp**](https://github.com/bimwright/dwg-mcp) | Autodesk AutoCAD 2022-2027 | 84 (31) | Query entities, layers, and blocks, draft and edit DWG geometry, dimensions, tables, Unicode text formatting, capture views, and export DXF. | Apache-2.0 |
-| [**ipt-mcp**](https://github.com/bimwright/ipt-mcp) | Autodesk Inventor 2022-2027 | 150 (39) | Build parametric parts, sketches, features, sheet metal, iParts, assemblies, and native engineering drawings with views, dimensions, and BOM tables. | Apache-2.0 |
-| [**nwd-mcp**](https://github.com/bimwright/nwd-mcp) | Autodesk Navisworks Manage 2022-2027 | 35 (25) | Query properties, search and select items, control visibility, and navigate saved viewpoints in federated coordination models. | Apache-2.0 |
+| [**ipt-mcp**](https://github.com/bimwright/ipt-mcp) | Autodesk Inventor 2022-2027 | 155 (41) | Build parametric parts, sketches, features, sheet metal, iParts, assemblies, and native engineering drawings with views, dimensions, and BOM tables. | Apache-2.0 |
+| [**nwd-mcp**](https://github.com/bimwright/nwd-mcp) | Autodesk Navisworks Manage 2022-2027 | 45 (28) | Query properties, search and select items, control visibility, and navigate saved viewpoints in federated coordination models. | Apache-2.0 |
 | [**bim-wiki**](https://github.com/bimwright/bim-wiki) | BIM Knowledge Base | - | Bilingual (Vietnamese-first) BIM reference covering ISO 19650, information management, project delivery, fillable templates, and Vietnam BIM regulations. | CC-BY-SA 4.0 |
 
 ## Shared Architecture
